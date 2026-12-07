@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.1",
+  "version": "0.21.2",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.1/DomDog-WebView2-Candidate-0.21.1-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73052563,
-  "packageSha256": "cb1651f91ebd67a505d4a6b1769fb8ba9a58b692084ef2ece474c3b68a7aafe6",
-  "description": "0.21.1 — без тестового кода в сборке для владельца, текст уведомлений по умолчанию выключен, подробности ошибки WebView2 копируются и попадают в отчёт",
-  "issuedAtUtc": "2026-11-14T14:14:10.9921588Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.2/DomDog-WebView2-Candidate-0.21.2-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73063826,
+  "packageSha256": "0a00272d35d581157f8877f5da6bf2bb56080901b709b2f937d4106ebb6ad6ab",
+  "description": "0.21.2 — вход в Threads через Instagram (общий профиль Meta, возврат в Threads после входа), Messenger возвращается в сообщения, адреса площадок больше не считаются чужими сайтами",
+  "issuedAtUtc": "2026-12-07T08:52:48.0802871Z"
 }
