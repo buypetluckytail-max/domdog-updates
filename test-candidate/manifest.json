@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.3",
+  "version": "0.21.4",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.3/DomDog-WebView2-Candidate-0.21.3-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73063882,
-  "packageSha256": "bdd615db7a62fd2286b11ee367d662d911d688f8753e25edf1d9c0d1ae65c03a",
-  "description": "0.21.3 — Одноклассники и их сообщения убраны; исправлена ошибка «необработанная ошибка (задача)» при запросе разрешений сайтами (например, Threads); исправления 0.21.2 сохранены",
-  "issuedAtUtc": "2026-12-07T09:47:40.1529068Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.4/DomDog-WebView2-Candidate-0.21.4-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73064019,
+  "packageSha256": "e3fb899a6fc907140779594377e1946818302d71096c6f7b7d95bef4bbc1eb3a",
+  "description": "0.21.4 — в «Почту» добавлена Яндекс Почта (вход через Яндекс ID, свой профиль); исправления 0.21.2–0.21.3 сохранены",
+  "issuedAtUtc": "2026-12-07T12:26:12.6945827Z"
 }
