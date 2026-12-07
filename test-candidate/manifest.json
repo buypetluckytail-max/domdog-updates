@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.2",
+  "version": "0.21.3",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.2/DomDog-WebView2-Candidate-0.21.2-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73063826,
-  "packageSha256": "0a00272d35d581157f8877f5da6bf2bb56080901b709b2f937d4106ebb6ad6ab",
-  "description": "0.21.2 — вход в Threads через Instagram (общий профиль Meta, возврат в Threads после входа), Messenger возвращается в сообщения, адреса площадок больше не считаются чужими сайтами",
-  "issuedAtUtc": "2026-12-07T08:52:48.0802871Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.3/DomDog-WebView2-Candidate-0.21.3-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73063882,
+  "packageSha256": "bdd615db7a62fd2286b11ee367d662d911d688f8753e25edf1d9c0d1ae65c03a",
+  "description": "0.21.3 — Одноклассники и их сообщения убраны; исправлена ошибка «необработанная ошибка (задача)» при запросе разрешений сайтами (например, Threads); исправления 0.21.2 сохранены",
+  "issuedAtUtc": "2026-12-07T09:47:40.1529068Z"
 }
