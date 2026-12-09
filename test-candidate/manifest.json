@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.9",
+  "version": "0.21.10",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.9/DomDog-WebView2-Candidate-0.21.9-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73089906,
-  "packageSha256": "b1344ad70b97f2fb748d590b49369f076550ff31e68f2ac16880778c9206eb98",
-  "description": "0.21.9 — меню площадки «Вернуться на стартовую страницу»; если после входа в аккаунт сайт площадки ответил «страницы нет» (как YouTube после проверки безопасности Google), вкладка сама возвращается на стартовую",
-  "issuedAtUtc": "2026-12-09T10:47:24.8179252Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.10/DomDog-WebView2-Candidate-0.21.10-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73090016,
+  "packageSha256": "1a8bb93858b9b1dd9c81be5d39f14708b731a810e485b5c4e7cf3fe62e056b3c",
+  "description": "0.21.10 — в «Мессенджеры» добавлены «Pinterest: сообщения» (вход общий с Pinterest)",
+  "issuedAtUtc": "2026-12-09T14:31:52.4860689Z"
 }
