@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.5",
+  "version": "0.21.6",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.5/DomDog-WebView2-Candidate-0.21.5-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73066868,
-  "packageSha256": "b84fdfb97f558f3b31cb9f2bd9bcb87ad6f81e4eed4ee0fff7c431f19bdca4ee",
-  "description": "0.21.5 — своя стартовая страница у каждой площадки: правая кнопка по площадке → «Открывать на текущей странице» (профиль, канал Дзена, YouTube, Rutube); почты открываются сразу на входящих",
-  "issuedAtUtc": "2026-12-07T13:09:12.7684945Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.6/DomDog-WebView2-Candidate-0.21.6-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73072360,
+  "packageSha256": "e41ae1ad05561ca1c5c739682f0df21bd8e6a5e8bc2d917004cd2f8908eaf3ca",
+  "description": "0.21.6 — площадки не падают, когда защищённый DNS не отвечает: российские сервисы через DNS Windows, прежний адрес вместо отказа, соединения с повторами; Meta, WhatsApp, X, Telegram — по-прежнему только защищённый DNS",
+  "issuedAtUtc": "2026-12-09T07:06:35.7059622Z"
 }
