@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.8",
+  "version": "0.21.9",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.8/DomDog-WebView2-Candidate-0.21.8-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73088010,
-  "packageSha256": "7b8259332ab116476621dd58474278160490c5ba468da4bd654f63d263a57b5a",
-  "description": "0.21.8 — прокси программы под нагрузкой: очередь подключений и повторы (белый экран Instagram/YouTube), вариант «только заблокированные» (Meta, WhatsApp, X, Telegram, YouTube), проверка соединения сразу 8 соединениями",
-  "issuedAtUtc": "2026-12-09T08:42:40.6510368Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.9/DomDog-WebView2-Candidate-0.21.9-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73089906,
+  "packageSha256": "b1344ad70b97f2fb748d590b49369f076550ff31e68f2ac16880778c9206eb98",
+  "description": "0.21.9 — меню площадки «Вернуться на стартовую страницу»; если после входа в аккаунт сайт площадки ответил «страницы нет» (как YouTube после проверки безопасности Google), вкладка сама возвращается на стартовую",
+  "issuedAtUtc": "2026-12-09T10:47:24.8179252Z"
 }
