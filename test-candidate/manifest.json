@@ -2,11 +2,11 @@
   "productId": "domdog-social-browser-webview2-candidate",
   "channel": "test-candidate",
   "arch": "x64",
-  "version": "0.21.11",
+  "version": "0.21.12",
   "minCompatibleVersion": "0.18.0",
-  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.11/DomDog-WebView2-Candidate-0.21.11-win-x64-selfcontained.zip",
-  "packageSizeBytes": 73099188,
-  "packageSha256": "816cbc0cb96cf56baa67ff430821c3879f894219cfe541a02aa100e352d58ed6",
-  "description": "0.21.11 — исправлено завершение работы профилей Telegram и WhatsApp и повторное удаление данных после очистки.",
-  "issuedAtUtc": "2026-12-24T11:44:38.8718105Z"
+  "packageUrl": "https://github.com/buypetluckytail-max/domdog-updates/releases/download/v0.21.12/DomDog-WebView2-Candidate-0.21.12-win-x64-selfcontained.zip",
+  "packageSizeBytes": 73101948,
+  "packageSha256": "f8a9c43106954d3837a69d5809ab9236dff14c881898dab10cce03f9914d9a72",
+  "description": "0.21.12 — «Копировать изображение» и «Переслать в…» сохраняют картинку без HTML.",
+  "issuedAtUtc": "2027-01-01T19:22:35.5636688Z"
 }
